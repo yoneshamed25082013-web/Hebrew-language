@@ -1,0 +1,1 @@
+GRANT SELECT, INSERT, UPDATE, DELETE ON public.progress TO authenticated; GRANT ALL ON public.progress TO service_role;

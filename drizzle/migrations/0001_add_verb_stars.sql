@@ -1,0 +1,1 @@
+ALTER TABLE public.progress ADD COLUMN IF NOT EXISTS verb_stars integer NOT NULL DEFAULT 0;
